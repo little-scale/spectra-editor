@@ -1,5 +1,6 @@
 # Spectra
 
+Try it here: https://little-scale.github.io/spectra-editor/ 
 A browser-based spectral audio editor inspired by SPEAR (Sinusoidal Partial Editing Analysis and Resynthesis). Spectra allows you to visualize, edit, and resynthesize audio using sinusoidal partial tracking.
 
 ## Features
