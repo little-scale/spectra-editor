@@ -4325,6 +4325,11 @@ class Spectra {
         const shouldNormalize = document.getElementById('exportNormalize').checked;
         const includeNoise = document.getElementById('exportNoise').checked;
 
+        if (range === 'selection' && this.selectedPartials.size === 0) {
+            this.notify('Select a partial first');
+            return;
+        }
+
         this.hideModal('exportModal');
         this.setStatus('Synthesizing audio...');
 
